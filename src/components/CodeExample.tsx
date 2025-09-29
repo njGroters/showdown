@@ -7,7 +7,7 @@ export function CodeExample({ className }: { className?: string }) {
   return (
     <div
       className={clsx(
-        'bg-black rounded-md overflow-y-scroll flex flex-col grow max-h-2/3 whitespace-break-spaces',
+        'bg-black w-7xl rounded-md h-full overflow-y-scroll flex flex-col grow whitespace-break-spaces',
         className ?? 'text-white',
       )}
     >
