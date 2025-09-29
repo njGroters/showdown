@@ -11,7 +11,11 @@ export function CodeExample({ className }: { className?: string }) {
         className ?? 'text-white',
       )}
     >
-      <SyntaxHighlighter language="javascript" style={{ ...dracula }}>
+      <SyntaxHighlighter
+        language="javascript"
+        style={dracula}
+        customStyle={{ color: 'inherit' }}
+      >
         {exampleCodeText}
       </SyntaxHighlighter>
     </div>
