@@ -16,7 +16,7 @@ function App() {
 
   return (
     <div className="flex h-full flex-col grow bg-gray-500 p-4">
-      <div className="flex flex-row grow w-full justify-between">
+      <div className="flex gap-4 flex-row grow w-full justify-between">
         {battleOptions.map((option) => (
           <OptionColumn key={option} option={option} />
         ))}
